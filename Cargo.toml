@@ -9,6 +9,7 @@ codegen-units = 1
 lto = true
 
 [dependencies]
+itertools = "0.15.0"
 
 [dev-dependencies]
 assert_cmd = "2.2.2"
