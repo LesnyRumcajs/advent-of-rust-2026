@@ -19,3 +19,9 @@ description = "Run cargo test to execute all tests."
 run = '''
 cargo test --workspace --all-targets --quiet
 '''
+
+[tasks.codecov]
+description = "Generate codecov report"
+run = '''
+cargo llvm-cov --all-features --lcov --output-path lcov.info
+'''
