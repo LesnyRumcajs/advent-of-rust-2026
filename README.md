@@ -1,6 +1,6 @@
 # Advent of Code 2025
 ![Build](https://github.com/LesnyRumcajs/advent-of-rust-2026/workflows/Rust/badge.svg)
-[![codecov](https://codecov.io/gh/LesnyRumcajs/advent-of-rust-2026/graph/badge.svg?token=MPYURT0FZ6)](https://codecov.io/gh/LesnyRumcajs/advent-of-rust-2026)
+[![codecov](https://codecov.io/gh/LesnyRumcajs/advent-of-rust-2026/graph/badge.svg?token=BSBF3VK12N)](https://codecov.io/gh/LesnyRumcajs/advent-of-rust-2026)
 
 🦀🎄 https://adventofcode.com/2026/ 🎄🦀
 
