@@ -20,3 +20,4 @@ macro_rules! solution_day {
 }
 
 solution_day!(day1, "239018234", "136246968");
+solution_day!(day2, "3568", "5845");
