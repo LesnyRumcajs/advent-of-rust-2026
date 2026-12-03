@@ -1,4 +1,4 @@
-# Advent of Code 2025
+# Advent of Code 2026
 ![Build](https://github.com/LesnyRumcajs/advent-of-rust-2026/workflows/Rust/badge.svg)
 [![codecov](https://codecov.io/gh/LesnyRumcajs/advent-of-rust-2026/graph/badge.svg?token=BSBF3VK12N)](https://codecov.io/gh/LesnyRumcajs/advent-of-rust-2026)
 
