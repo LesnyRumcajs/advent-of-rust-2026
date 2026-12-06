@@ -24,4 +24,4 @@ solution_day!(day2, "3568", "5845");
 solution_day!(day3, "281", "944");
 solution_day!(day4, "8005", "1965");
 solution_day!(day5, "22560", "38494475");
-solution_day!(day6, "1347", "0");
+solution_day!(day6, "1347", "33,41");
